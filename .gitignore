@@ -1,0 +1,10 @@
+# Dataset Fashion-MNIST (ukuran besar / >100MB untuk train)
+# Unduh dari https://www.kaggle.com/datasets/zalando-research/fashionmnist
+8. Deep Learning/**/fashion-mnist_train.csv
+8. Deep Learning/**/fashion-mnist_test.csv
+
+# Python / Jupyter temporary files
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/

@@ -40,18 +40,20 @@ Materi praktikum mencakup berbagai paradigma dan algoritma machine learning, mul
 ## Struktur Repositori
 
 ```text
-Modul-ML-Praktikum/
+5054251003_Modul-Praktikum-ML-RKA/
 ├── 1.Tugas_KNN/
-├── 2.Tugas_NaiveBayes&LogReg/
-├── 3.Tugas_DecisionTree/ (Coming Soon)
-├── 4.Tugas_SVM&ANN/ (Coming Soon)
-├── 5.Tugas_Regression/ (Coming Soon)
-├── 6.Tugas_K-MeansClustering/ (Coming Soon)
-├── 7.Tugas_HierarchicalClustering/ (Coming Soon)
-├── 8.Tugas_DBSCAN_BIRCH_EM/ (Coming Soon)
-├── 9.Tugas_DeepLearning(CNN)/ (Coming Soon)
-└── 10.Tugas_ReinforcementLearning/ (Coming Soon)
+├── 2.Naive_Bayes,Logistic_Regression/
+├── 3. Decision Tree Classifier/
+├── 4.SVM, ANN/
+├── 5. Supervised Learning Regression/
+├── 6. KMeans_Hierarchical Clustering/
+├── 7. DBSCAN, BIRCH, EM/
+├── 8. Deep Learning/
+│   └── PyTorch/
+└── 9. Reinforcement Learning/
 ```
+
+**Identitas Mahasiswa:** Firdaus Mangkona (`5054251003`) — Program Studi Rekayasa Kecerdasan Artifisial, ITS.
 
 Setiap folder berisi materi dan/atau notebook yang diperlukan untuk menyelesaikan tugas praktikum pada topik terkait.
 
@@ -89,7 +91,7 @@ Konsep utama yang dipraktikkan meliputi:
 Folder:
 
 ```text
-2.Tugas_NaiveBayes&LogReg/
+2.Naive_Bayes,Logistic_Regression/
 ```
 
 Praktikum ini membahas dua algoritma klasifikasi, yaitu **Naive Bayes** dan **Logistic Regression**.
@@ -110,7 +112,7 @@ Konsep utama yang dipraktikkan meliputi:
 Folder:
 
 ```text
-3.Tugas_DecisionTree/
+3. Decision Tree Classifier/
 ```
 
 Praktikum ini berfokus pada algoritma **Decision Tree** untuk klasifikasi dan/atau prediksi.
@@ -132,7 +134,7 @@ Konsep utama yang dipraktikkan meliputi:
 Folder:
 
 ```text
-4.Tugas_SVM&ANN/
+4.SVM, ANN/
 ```
 
 Praktikum ini membahas **Support Vector Machine (SVM)** dan **Artificial Neural Network (ANN)** sebagai algoritma untuk menyelesaikan permasalahan klasifikasi.
@@ -154,7 +156,7 @@ Konsep utama yang dipraktikkan meliputi:
 Folder:
 
 ```text
-5.Tugas_Regression/
+5. Supervised Learning Regression/
 ```
 
 Praktikum ini berfokus pada permasalahan **regression**, yaitu memprediksi nilai target yang bersifat kontinu.
@@ -175,55 +177,32 @@ Konsep utama yang dipraktikkan meliputi:
 
 Unsupervised learning merupakan paradigma machine learning yang bekerja dengan data tanpa label. Algoritma digunakan untuk menemukan pola, struktur, atau kelompok yang terdapat di dalam data.
 
-#### 6. K-Means Clustering
+#### 6. K-Means & Hierarchical Clustering
 
 Folder:
 
 ```text
-6.Tugas_K-MeansClustering/
+6. KMeans_Hierarchical Clustering/
 ```
 
-Praktikum ini membahas algoritma **K-Means Clustering** untuk mengelompokkan data berdasarkan kemiripan karakteristik.
+Praktikum ini membahas algoritma **K-Means Clustering** dan **Hierarchical Clustering** untuk mengelompokkan data berdasarkan kemiripan karakteristik serta membangun struktur pengelompokan bertingkat.
 
 Konsep utama yang dipraktikkan meliputi:
 
-* Centroid
-* Perhitungan jarak
-* Proses iteratif K-Means
-* Pemilihan jumlah cluster
-* Elbow Method
-* Evaluasi hasil clustering
-* Visualisasi cluster
+* Centroid, perhitungan jarak, dan proses iteratif K-Means
+* Transformasi log dan feature scaling pada data skewed
+* Pemilihan jumlah cluster (Elbow Method & Silhouette Score)
+* Agglomerative Clustering, dendrogram, dan metode linkage (`ward`, `complete`, `average`, `single`)
+* Evaluasi internal (Silhouette, Davies-Bouldin, Calinski-Harabasz) & visualisasi PCA 2D
 
 ---
 
-#### 7. Hierarchical Clustering
+#### 7. DBSCAN, BIRCH & EM
 
 Folder:
 
 ```text
-7.Tugas_HierarchicalClustering/
-```
-
-Praktikum ini membahas **Hierarchical Clustering** untuk membentuk struktur pengelompokan data secara bertingkat.
-
-Konsep utama yang dipraktikkan meliputi:
-
-* Agglomerative Clustering
-* Distance dan linkage
-* Dendrogram
-* Pemilihan jumlah cluster
-* Visualisasi hasil clustering
-* Analisis struktur hierarki data
-
----
-
-#### 8. DBSCAN, BIRCH & EM
-
-Folder:
-
-```text
-8.Tugas_DBSCAN_BIRCH_EM/
+7. DBSCAN, BIRCH, EM/
 ```
 
 Praktikum ini membahas beberapa algoritma clustering dengan pendekatan yang berbeda, yaitu **DBSCAN**, **BIRCH**, dan **Expectation-Maximization (EM)**.
@@ -233,8 +212,8 @@ Konsep utama yang dipraktikkan meliputi:
 * Density-based clustering
 * Identifikasi noise menggunakan DBSCAN
 * Parameter `eps` dan `min_samples`
-* Clustering pada dataset berukuran besar menggunakan BIRCH
-* Probabilistic clustering menggunakan EM
+* Clustering dengan CF-Tree menggunakan BIRCH
+* Probabilistic clustering menggunakan EM (Gaussian Mixture Model)
 * Perbandingan karakteristik dan hasil clustering
 
 ---
@@ -243,27 +222,22 @@ Konsep utama yang dipraktikkan meliputi:
 
 Deep learning merupakan subbidang machine learning yang menggunakan jaringan saraf tiruan dengan banyak lapisan untuk mempelajari representasi fitur dari data secara otomatis.
 
-#### 9. Deep Learning (CNN)
+#### 8. Deep Learning (ANN & CNN - PyTorch)
 
 Folder:
 
 ```text
-9.Tugas_DeepLearning(CNN)/
+8. Deep Learning/PyTorch/
 ```
 
-Praktikum ini berfokus pada implementasi **Convolutional Neural Network (CNN)** untuk menyelesaikan permasalahan berbasis citra.
+Praktikum ini berfokus pada implementasi **Artificial Neural Network (ANN)** dan **Convolutional Neural Network (CNN)** menggunakan PyTorch untuk data tabular (Customer Churn) dan citra (Fashion-MNIST).
 
 Konsep utama yang dipraktikkan meliputi:
 
-* Struktur dasar neural network
-* Convolution layer
-* Activation function
-* Pooling layer
-* Feature extraction
-* Fully connected layer
-* Training CNN
-* Evaluasi model klasifikasi citra
-* Analisis hasil prediksi
+* Struktur dasar neural network & training loop PyTorch
+* Dropout, Batch Normalization, dan penanganan data imbalanced (`pos_weight`)
+* Convolution layer, activation function, dan pooling layer
+* Evaluasi model klasifikasi dan visualisasi feature map
 
 ---
 
@@ -271,12 +245,12 @@ Konsep utama yang dipraktikkan meliputi:
 
 Reinforcement learning merupakan paradigma machine learning di mana sebuah agent belajar mengambil keputusan melalui interaksi dengan environment. Agent menerima reward atau penalty sebagai umpan balik untuk meningkatkan strategi pengambilan keputusan.
 
-#### 10. Reinforcement Learning
+#### 9. Reinforcement Learning
 
 Folder:
 
 ```text
-10.Tugas_ReinforcementLearning/
+9. Reinforcement Learning/
 ```
 
 Praktikum ini memperkenalkan konsep dasar **Reinforcement Learning** melalui interaksi antara agent dan environment.
